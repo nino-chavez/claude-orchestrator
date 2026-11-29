@@ -131,9 +131,8 @@ docker run -e ANTHROPIC_API_KEY=sk-ant-... -p 8000:8000 claude-orchestrator
 
 ## Project Tools
 
-This repo includes two Claude Code development toolkits:
+This repo includes one Claude Code development toolkit:
 
-- **Specchain** — Spec-driven development workflow (`/new-spec`, `/create-spec`, `/implement-spec`)
 - **Claude Docs Toolkit** — Documentation generation commands (`/init-docs`, `/doc-*`)
 
 ## License

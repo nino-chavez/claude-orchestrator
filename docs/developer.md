@@ -36,10 +36,8 @@ claude-orchestrator/
 ├── requirements.txt   # Python dependencies
 ├── .env.example       # Environment variable template
 ├── docs/              # Project documentation
-├── specchain/         # Spec-driven dev workflow tooling
-└── .claude/           # Claude Code agents and commands
-    ├── agents/specchain/    # Specchain agent definitions
-    └── commands/            # Doc toolkit + specchain commands
+└── .claude/           # Claude Code commands
+    └── commands/      # Doc toolkit commands
 ```
 
 ## Running
